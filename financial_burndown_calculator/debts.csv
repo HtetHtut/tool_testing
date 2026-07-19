@@ -1,0 +1,6 @@
+account_name,monthly_payment,balance,apr_percentage
+example1, 100, 1000, 3
+example2, 200, 2000, 2
+example3, 300, 3000, 1
+example4, 400, 4000, 0
+example5, 500, 5000, -1
