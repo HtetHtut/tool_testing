@@ -1,0 +1,19 @@
+# .pre-commit-config.yaml
+repos:
+  # 1. Ruff: Handles linting, sorting imports, and formatting
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.9.0  # Use the latest version
+    hooks:
+      # Linter + auto-fixing common issues
+      - id: ruff
+        args: [ --fix ]
+      # Formatter (replaces Black)
+      - id: ruff-format
+
+  # 2. Mypy: Handles strict static type checking
+  - repo: https://github.com/pre-commit/mirrors-mypy
+    rev: v1.10.0  # Match the version used in your environment
+    hooks:
+      - id: mypy
+        # Passes the '--strict' flag to the Mypy executable
+        args: [ --strict ]
